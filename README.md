@@ -279,3 +279,69 @@ Webを見る限りレシピサイトが沢山あることから食事を用意�
 ## 11. 画面遷移図（Figma）
 - URL: https://www.figma.com/design/xmpmQOaAPOG13Vf8HeZOQS/%E5%8D%92%E6%A5%AD%E5%88%B6%E4%BD%9C?node-id=0-1&p=f&t=Y22hwWpTOgX0jjXZ-0
 - 共有設定: リンクを知っている全員が閲覧可能に設定済み
+
+### 12.ER図
+（最新のER図スクリーンショットを画像が直接表示される形で貼り付け）
+共有リンク: ER図
+- URL: https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&viewer-ui=classic&highlight=0000ff&edit=_blank&layers=1&nav=1&dark=auto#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
+
+### 本サービスの概要（700文字以内）
+食材・時間・調理手段の3ステップ（肉/魚/野菜・10/15/20分・包丁不要/レンジ/ワンパン）からレシピを選び、材料を買い物リストへ反映して購入管理できるWebアプリです。共働きや平日の夕飯準備で「何を作るか・何を買うか」に迷う負担を減らし、作れるかなを作れたに変えます。MVPではログイン・任意プロフィール、3ステップ絞り込み、レシピ閲覧、買い物リストのチェック・削除・リセットを実装し、本リリースで余り食材再利用や作れポート、調理家電連携へ拡張します。
+
+### MVPで実装する予定の機能
+- ユーザー登録・ログイン・ログアウト（メール＋パスワード認証）
+- 任意プロフィール登録・編集（ニックネーム・性別・年代・都道府県）
+- 3ステップ選択によるレシピ検索・一覧・詳細閲覧
+- レシピ材料の買い物リスト追加・購入済みチェック・削除・リセット
+
+### テーブル詳細
+
+#### users（ユーザー情報・認証・任意プロフィール）
+- id : bigint / 主キー（PK）
+- email : string / ログイン用メールアドレス（NOT NULL, UNIQUE）
+- encrypted_password : string / Devise等で暗号化されたパスワード（NOT NULL）
+- nickname : string / 表示名（任意）
+- gender : integer / 性別（任意・enum想定）
+- age_group : integer / 年代（任意・enum想定）
+- prefecture : integer / 都道府県（任意・enum想定）
+- created_at : datetime / 作成日時（NOT NULL）
+- updated_at : datetime / 更新日時（NOT NULL）
+
+#### recipes（レシピ）
+- id : bigint / 主キー（PK）
+- title : string / レシピ名（NOT NULL）
+- category : integer / メイン食材区分：肉・魚・野菜（NOT NULL・enum想定）
+- cooking_time : integer / 調理時間の目安：10/15/20分（NOT NULL）
+- cooking_method : integer / 調理手段：包丁不要/レンジ/ワンパン（NOT NULL・enum想定）
+- instructions : text / 作り方・手順（NOT NULL）
+- image_url : string / レシピ画像URL（任意）
+- created_at : datetime / 作成日時（NOT NULL）
+- updated_at : datetime / 更新日時（NOT NULL）
+
+#### recipe_ingredients（レシピごとの材料）
+- id : bigint / 主キー（PK）
+- recipe_id : bigint / レシピ外部キー（FK: recipes.id, NOT NULL）
+- name : string / 材料名（例：豚こま肉、キャベツ）（NOT NULL）
+- amount : string / 分量（例：200g、1/4個）（NOT NULL）
+- created_at : datetime / 作成日時（NOT NULL）
+- updated_at : datetime / 更新日時（NOT NULL）
+
+#### shopping_list_items（買い物リスト項目）
+- id : bigint / 主キー（PK）
+- user_id : bigint / ユーザー外部キー（FK: users.id, NOT NULL）
+- recipe_id : bigint / 元レシピ外部キー（FK: recipes.id, 任意）
+- ingredient_name : string / 買い物リスト上の材料名（NOT NULL）
+- amount : string / 分量（NOT NULL）
+- is_purchased : boolean / 購入済みフラグ（NOT NULL）
+- created_at : datetime / 作成日時（NOT NULL）
+- updated_at : datetime / 更新日時（NOT NULL）
+
+### ER図の注意点
+- [ ] 最新のER図スクリーンショットがPRに掲載されているか
+- [ ] テーブル名は複数形になっているか
+- [ ] カラムの型は記載されているか
+- [ ] 外部キーは適切か
+- [ ] リレーションは正しく描かれているか
+- [ ] 多対多の関係になっていないか
+- [ ] STIを使用していないか
+- [ ] postsテーブルに post_name のような命名をしていないか
