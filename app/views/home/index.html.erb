@@ -1,0 +1,38 @@
+<% content_for :title, "タップde Deli" %>
+
+<div class="w-full max-w-2xl mx-auto py-12 px-4 text-center space-y-8">
+  <div class="space-y-3">
+    <p class="text-sm font-semibold tracking-wide text-emerald-700">
+      3タップで献立から買い物リストまで
+    </p>
+    <h1 class="text-3xl font-bold text-slate-900">
+      タップde Deli
+    </h1>
+    <p class="text-slate-600 leading-relaxed">
+      その日の気分や調理時間に合わせてレシピを提案し、必要な買い物リストを作ります。
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left">
+    <div class="rounded-xl border border-slate-200 p-4 bg-white">
+      <p class="text-xs font-bold text-emerald-700">TAP 1</p>
+      <p class="mt-1 font-semibold text-slate-900">カテゴリを選ぶ</p>
+      <p class="mt-1 text-sm text-slate-600">食べたいカテゴリを選択</p>
+    </div>
+    <div class="rounded-xl border border-slate-200 p-4 bg-white">
+      <p class="text-xs font-bold text-emerald-700">TAP 2</p>
+      <p class="mt-1 font-semibold text-slate-900">調理時間を決定</p>
+      <p class="mt-1 text-sm text-slate-600">今日調理に使える時間</p>
+    </div>
+    <div class="rounded-xl border border-slate-200 p-4 bg-white">
+      <p class="text-xs font-bold text-emerald-700">TAP 3</p>
+      <p class="mt-1 font-semibold text-slate-900">調理手段</p>
+      <p class="mt-1 text-sm text-slate-600">手軽に簡単調理</p>
+    </div>
+  </div>
+
+  <div>
+    <%= link_to "はじめる", "#",
+          class: "inline-flex items-center justify-center rounded-lg bg-emerald-600 px-6 py-3 text-white font-semibold hover:bg-emerald-700 transition" %>
+  </div>
+</div>
